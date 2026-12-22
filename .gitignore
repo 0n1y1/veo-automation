@@ -1,0 +1,20 @@
+# Local files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+*.log
+*.zip
+*.crx
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+/downloads/
+/outputs/
+/prompts/

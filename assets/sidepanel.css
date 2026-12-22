@@ -1,0 +1,2319 @@
+/* ==========================================================================
+   VEO AUTOMATION v2.4.2 — CALIBRATED DUAL-THEME STUDIO COLOR ARCHITECTURE
+   4 Domain-Tuned Palettes: Cinema Gold (Default) · Graphite Cobalt · Terracotta · Emerald
+   ========================================================================== */
+
+/* DEFAULT PALETTE (P5): Warm Basalt & Cinema Amber Gold — Dark */
+:root,
+:root[data-theme="dark"],
+:root[data-theme="dark"][data-palette="amber"] {
+  color-scheme: dark;
+
+  --surface-0-canvas:   #0E0D0B;
+  --surface-1-sunken:   #090807;
+  --surface-2-card:     #161412;
+  --surface-3-control:  #211E1A;
+  --surface-3-hover:    #2B2722;
+  --surface-3-active:   #35302A;
+  --surface-4-glass:    rgba(22, 20, 18, 0.92);
+  --surface-backdrop:   rgba(6, 5, 4, 0.74);
+
+  --border-subtle:      rgba(255, 248, 235, 0.07);
+  --border-default:     rgba(255, 248, 235, 0.12);
+  --border-strong:      rgba(255, 248, 235, 0.22);
+  --border-focus:       #F59E0B;
+  --hairline-top:       inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+  --hairline-glass:     inset 0 1px 0 0 rgba(255, 255, 255, 0.09), inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --well-inner-shadow:  inset 0 1px 2px 0 rgba(0, 0, 0, 0.52);
+
+  --shadow-card:        0 1px 3px rgba(0, 0, 0, 0.38), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-control:     0 1px 2px rgba(0, 0, 0, 0.30);
+  --shadow-floating:    0 18px 40px -8px rgba(0, 0, 0, 0.72), 0 4px 12px -2px rgba(0, 0, 0, 0.48);
+
+  --ink-primary:        #F5F3EF;
+  --ink-secondary:      #A8A29E;
+  --ink-muted:          #78716C;
+  --ink-on-accent:      #1C1202;
+  --ink-code:           #FCD34D;
+
+  --accent-primary:       #F59E0B;
+  --accent-primary-hover: #FBBF24;
+  --accent-primary-press: #D97706;
+  --accent-soft-bg:       rgba(245, 158, 11, 0.14);
+  --accent-soft-border:   rgba(245, 158, 11, 0.34);
+  --accent-glow:          rgba(245, 158, 11, 0.28);
+  --accent-ring:          0 0 0 2px var(--surface-0-canvas), 0 0 0 4px rgba(245, 158, 11, 0.58);
+
+  --status-idle-fg:         #A8A29E;
+  --status-idle-bg:         rgba(168, 162, 158, 0.11);
+  --status-idle-border:     rgba(168, 162, 158, 0.22);
+
+  --status-queued-fg:       #D6D3D1;
+  --status-queued-bg:       rgba(214, 211, 209, 0.13);
+  --status-queued-border:   rgba(214, 211, 209, 0.25);
+
+  --status-gen-fg:          var(--accent-primary-hover);
+  --status-gen-bg:          var(--accent-soft-bg);
+  --status-gen-border:      var(--accent-soft-border);
+
+  --status-upscale-fg:      #C084FC;
+  --status-upscale-bg:      rgba(192, 132, 252, 0.12);
+  --status-upscale-border:  rgba(192, 132, 252, 0.30);
+
+  --status-cooldown-fg:     #FBBF24;
+  --status-cooldown-bg:     rgba(251, 191, 36, 0.12);
+  --status-cooldown-border: rgba(251, 191, 36, 0.30);
+
+  --status-done-fg:         #4ADE80;
+  --status-done-bg:         rgba(74, 222, 128, 0.12);
+  --status-done-border:     rgba(74, 222, 128, 0.30);
+
+  --status-error-fg:        #F87171;
+  --status-error-bg:        rgba(248, 113, 113, 0.12);
+  --status-error-border:    rgba(248, 113, 113, 0.32);
+
+  --scrollbar-track:        transparent;
+  --scrollbar-thumb:        rgba(255, 248, 235, 0.18);
+  --scrollbar-thumb-hover:  rgba(255, 248, 235, 0.34);
+  --slider-track:           #2C2823;
+  --slider-thumb-bg:        #FAF8F5;
+  --slider-thumb-border:    var(--accent-primary);
+  --progress-track-bg:      rgba(255, 248, 235, 0.10);
+}
+
+/* DEFAULT PALETTE (P5): Warm Basalt & Cinema Amber Gold — Light */
+:root[data-theme="light"],
+:root[data-theme="light"][data-palette="amber"] {
+  color-scheme: light;
+
+  --surface-0-canvas:   #F8F6F2;
+  --surface-1-sunken:   #EFECE6;
+  --surface-2-card:     #FFFFFF;
+  --surface-3-control:  #F2EFE9;
+  --surface-3-hover:    #E7E2D9;
+  --surface-3-active:   #DCD5C9;
+  --surface-4-glass:    rgba(255, 255, 255, 0.92);
+  --surface-backdrop:   rgba(24, 22, 21, 0.42);
+
+  --border-subtle:      rgba(24, 22, 21, 0.07);
+  --border-default:     rgba(24, 22, 21, 0.12);
+  --border-strong:      rgba(24, 22, 21, 0.22);
+  --border-focus:       #B45309;
+  --hairline-top:       inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+  --hairline-glass:     inset 0 1px 0 0 rgba(255, 255, 255, 0.96), inset 0 0 0 1px rgba(24, 22, 21, 0.06);
+  --well-inner-shadow:  inset 0 1px 2px 0 rgba(24, 22, 21, 0.05);
+
+  --shadow-card:        0 1px 3px rgba(24, 22, 21, 0.05), 0 1px 1px rgba(24, 22, 21, 0.03);
+  --shadow-control:     0 1px 2px rgba(24, 22, 21, 0.05);
+  --shadow-floating:    0 18px 36px -8px rgba(24, 22, 21, 0.16), 0 4px 10px -2px rgba(24, 22, 21, 0.07);
+
+  --ink-primary:        #181615;
+  --ink-secondary:      #57534E;
+  --ink-muted:          #78716C;
+  --ink-on-accent:      #FFFFFF;
+  --ink-code:           #92400E;
+
+  --accent-primary:       #B45309;
+  --accent-primary-hover: #92400E;
+  --accent-primary-press: #78350F;
+  --accent-soft-bg:       rgba(180, 83, 9, 0.10);
+  --accent-soft-border:   rgba(180, 83, 9, 0.28);
+  --accent-glow:          rgba(180, 83, 9, 0.20);
+  --accent-ring:          0 0 0 2px #FFFFFF, 0 0 0 4px rgba(180, 83, 9, 0.48);
+
+  --status-idle-fg:         #57534E;
+  --status-idle-bg:         rgba(87, 83, 78, 0.09);
+  --status-idle-border:     rgba(87, 83, 78, 0.20);
+
+  --status-queued-fg:       #44403C;
+  --status-queued-bg:       rgba(68, 64, 60, 0.10);
+  --status-queued-border:   rgba(68, 64, 60, 0.22);
+
+  --status-gen-fg:          var(--accent-primary);
+  --status-gen-bg:          var(--accent-soft-bg);
+  --status-gen-border:      var(--accent-soft-border);
+
+  --status-upscale-fg:      #7E22CE;
+  --status-upscale-bg:      rgba(126, 34, 206, 0.09);
+  --status-upscale-border:  rgba(126, 34, 206, 0.24);
+
+  --status-cooldown-fg:     #B45309;
+  --status-cooldown-bg:     rgba(180, 83, 9, 0.10);
+  --status-cooldown-border: rgba(180, 83, 9, 0.26);
+
+  --status-done-fg:         #15803D;
+  --status-done-bg:         rgba(21, 128, 61, 0.09);
+  --status-done-border:     rgba(21, 128, 61, 0.25);
+
+  --status-error-fg:        #B91C1C;
+  --status-error-bg:        rgba(185, 28, 28, 0.09);
+  --status-error-border:    rgba(185, 28, 28, 0.26);
+
+  --scrollbar-track:        transparent;
+  --scrollbar-thumb:        rgba(24, 22, 21, 0.18);
+  --scrollbar-thumb-hover:  rgba(24, 22, 21, 0.32);
+  --slider-track:           #D6D1C7;
+  --slider-thumb-bg:        #FFFFFF;
+  --slider-thumb-border:    var(--accent-primary);
+  --progress-track-bg:      rgba(24, 22, 21, 0.09);
+}
+
+/* PALETTE 2 (P1): Graphite & Cobalt */
+:root[data-theme="dark"][data-palette="cobalt"] {
+  --surface-0-canvas:   #0B0C0F;
+  --surface-1-sunken:   #07080A;
+  --surface-2-card:     #121419;
+  --surface-3-control:  #1A1D24;
+  --surface-3-hover:    #232730;
+  --surface-3-active:   #2C313D;
+  --surface-4-glass:    rgba(18, 20, 25, 0.92);
+  --ink-primary:        #F3F4F6;
+  --ink-secondary:      #9CA3AF;
+  --ink-muted:          #6B7280;
+  --ink-on-accent:      #071124;
+  --ink-code:           #93C5FD;
+  --border-focus:         #4F8CFF;
+  --accent-primary:       #4F8CFF;
+  --accent-primary-hover: #6BA0FF;
+  --accent-primary-press: #3B76F6;
+  --accent-soft-bg:       rgba(79, 140, 255, 0.14);
+  --accent-soft-border:   rgba(79, 140, 255, 0.34);
+  --accent-glow:          rgba(79, 140, 255, 0.28);
+  --accent-ring:          0 0 0 2px var(--surface-0-canvas), 0 0 0 4px rgba(79, 140, 255, 0.58);
+  --slider-track:         #252934;
+}
+:root[data-theme="light"][data-palette="cobalt"] {
+  --surface-0-canvas:   #F6F7F9;
+  --surface-1-sunken:   #ECEEF2;
+  --surface-2-card:     #FFFFFF;
+  --surface-3-control:  #EEF0F4;
+  --surface-3-hover:    #E2E6EC;
+  --surface-3-active:   #D4DAE3;
+  --ink-primary:        #111318;
+  --ink-secondary:      #4B5563;
+  --ink-muted:          #6B7280;
+  --ink-on-accent:      #FFFFFF;
+  --ink-code:           #1D4ED8;
+  --border-focus:         #2563EB;
+  --accent-primary:       #2563EB;
+  --accent-primary-hover: #1D4ED8;
+  --accent-primary-press: #1E40AF;
+  --accent-soft-bg:       rgba(37, 99, 235, 0.10);
+  --accent-soft-border:   rgba(37, 99, 235, 0.28);
+  --accent-glow:          rgba(37, 99, 235, 0.22);
+  --accent-ring:          0 0 0 2px #FFFFFF, 0 0 0 4px rgba(37, 99, 235, 0.48);
+  --slider-track:         #D1D5DB;
+}
+
+/* PALETTE 3 (P2): Warm Paper & Terracotta */
+:root[data-theme="dark"][data-palette="terracotta"] {
+  --surface-0-canvas:   #11100E;
+  --surface-1-sunken:   #0A0908;
+  --surface-2-card:     #191715;
+  --surface-3-control:  #23201D;
+  --surface-3-hover:    #2D2925;
+  --surface-3-active:   #38332E;
+  --surface-4-glass:    rgba(25, 23, 21, 0.92);
+  --ink-primary:        #F5F2EB;
+  --ink-secondary:      #A8A29E;
+  --ink-muted:          #78716C;
+  --ink-on-accent:      #1C0C07;
+  --ink-code:           #FDBA74;
+  --border-focus:         #E07A5F;
+  --accent-primary:       #E07A5F;
+  --accent-primary-hover: #EA9077;
+  --accent-primary-press: #C86247;
+  --accent-soft-bg:       rgba(224, 122, 95, 0.15);
+  --accent-soft-border:   rgba(224, 122, 95, 0.35);
+  --accent-glow:          rgba(224, 122, 95, 0.28);
+  --accent-ring:          0 0 0 2px var(--surface-0-canvas), 0 0 0 4px rgba(224, 122, 95, 0.58);
+  --slider-track:         #2E2A26;
+}
+:root[data-theme="light"][data-palette="terracotta"] {
+  --surface-0-canvas:   #F7F5F0;
+  --surface-1-sunken:   #EDEAE2;
+  --surface-2-card:     #FFFFFF;
+  --surface-3-control:  #EFECE4;
+  --surface-3-hover:    #E5E0D5;
+  --surface-3-active:   #D8D2C5;
+  --ink-primary:        #1C1917;
+  --ink-secondary:      #57534E;
+  --ink-muted:          #78716C;
+  --ink-on-accent:      #FFFFFF;
+  --ink-code:           #A94D30;
+  --border-focus:         #C25E3E;
+  --accent-primary:       #C25E3E;
+  --accent-primary-hover: #A94D30;
+  --accent-primary-press: #8F3F25;
+  --accent-soft-bg:       rgba(194, 94, 62, 0.11);
+  --accent-soft-border:   rgba(194, 94, 62, 0.28);
+  --accent-glow:          rgba(194, 94, 62, 0.22);
+  --accent-ring:          0 0 0 2px #FFFFFF, 0 0 0 4px rgba(194, 94, 62, 0.48);
+  --slider-track:         #D6D1C4;
+}
+
+/* PALETTE 4 (P3): Carbon & Emerald Teal */
+:root[data-theme="dark"][data-palette="emerald"] {
+  --surface-0-canvas:   #0A0D0C;
+  --surface-1-sunken:   #060807;
+  --surface-2-card:     #111615;
+  --surface-3-control:  #18201E;
+  --surface-3-hover:    #202B28;
+  --surface-3-active:   #283633;
+  --surface-4-glass:    rgba(17, 22, 21, 0.92);
+  --ink-primary:        #ECF2F0;
+  --ink-secondary:      #94A39E;
+  --ink-muted:          #64736E;
+  --ink-on-accent:      #042F2E;
+  --ink-code:           #5EEAD4;
+  --border-focus:         #2DD4BF;
+  --accent-primary:       #2DD4BF;
+  --accent-primary-hover: #5EEAD4;
+  --accent-primary-press: #14B8A6;
+  --accent-soft-bg:       rgba(45, 212, 191, 0.13);
+  --accent-soft-border:   rgba(45, 212, 191, 0.33);
+  --accent-glow:          rgba(45, 212, 191, 0.26);
+  --accent-ring:          0 0 0 2px var(--surface-0-canvas), 0 0 0 4px rgba(45, 212, 191, 0.56);
+  --slider-track:         #212C29;
+}
+:root[data-theme="light"][data-palette="emerald"] {
+  --surface-0-canvas:   #F4F7F6;
+  --surface-1-sunken:   #E8EEEC;
+  --surface-2-card:     #FFFFFF;
+  --surface-3-control:  #EBF0EE;
+  --surface-3-hover:    #DFE7E4;
+  --surface-3-active:   #CFDCD7;
+  --ink-primary:        #0F1715;
+  --ink-secondary:      #4B5955;
+  --ink-muted:          #6B7B76;
+  --ink-on-accent:      #FFFFFF;
+  --ink-code:           #0F766E;
+  --border-focus:         #0D9488;
+  --accent-primary:       #0D9488;
+  --accent-primary-hover: #0F766E;
+  --accent-primary-press: #115E59;
+  --accent-soft-bg:       rgba(13, 148, 136, 0.10);
+  --accent-soft-border:   rgba(13, 148, 136, 0.28);
+  --accent-glow:          rgba(13, 148, 136, 0.20);
+  --accent-ring:          0 0 0 2px #FFFFFF, 0 0 0 4px rgba(13, 148, 136, 0.48);
+  --slider-track:         #CBD5D1;
+}
+
+/* Spatial Geometry, Typography & Motion Tokens */
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'Fira Code', monospace;
+
+  /* Concentric Radii: Card (14px) -> Subpanel (10px) -> Control (8px) -> Chip (6px) */
+  --radius-card:     14px;
+  --radius-subpanel: 10px;
+  --radius-control:  8px;
+  --radius-chip:     6px;
+  --radius-pill:     9999px;
+
+  /* Proportional Spacing Rhythm */
+  --frame-pad:  12px;
+  --zone-gap:   14px;
+  --card-pad:   12px;
+  --stack-gap:  10px;
+  --control-h:  34px;
+  --control-sm: 28px;
+
+  /* Kinetic Choreography */
+  --ease-out-expo:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-spring:       cubic-bezier(0.34, 1.42, 0.64, 1);
+  --dur-instant:       80ms;
+  --dur-micro:         140ms;
+  --dur-panel:         220ms;
+  --dur-progress:      300ms;
+  --press-scale:       0.98;
+}
+
+/* Zero-Blur Root Density Scaling (Replaces blurry CSS zoom) */
+html[data-density="small"] {
+  font-size: 14px;
+  --frame-pad: 10px;
+  --zone-gap:  11px;
+  --card-pad:  10px;
+  --control-h: 30px;
+  --control-sm: 26px;
+}
+html,
+html[data-density="medium"] {
+  font-size: 15.25px;
+}
+html[data-density="max"] {
+  font-size: 16.5px;
+  --frame-pad: 14px;
+  --zone-gap:  16px;
+  --card-pad:  14px;
+  --control-h: 38px;
+  --control-sm: 30px;
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  background-color: var(--surface-0-canvas);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+p, h1, h2, h3, h4 {
+  margin: 0;
+}
+
+/* Slim Custom Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: var(--radius-pill);
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+/* Focus-Visible Accessibility Ring */
+:where(button, input, select, textarea, [role="tab"], [role="switch"]):focus-visible {
+  outline: none;
+  box-shadow: var(--accent-ring);
+}
+
+/* Tabular Numbers & RTL Direction Utilities */
+.tnum {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1;
+}
+.ltr-island {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[dir="rtl"] .veo-icon-dir {
+  transform: scaleX(-1);
+}
+
+.veo-icon {
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+@keyframes veo-spin {
+  to { transform: rotate(360deg); }
+}
+.veo-icon-spin {
+  animation: veo-spin 1s linear infinite;
+}
+
+/* App Shell & Container Query Context */
+.veo-shell {
+  container-type: inline-size;
+  container-name: veo-shell;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  width: 100%;
+  background-color: var(--surface-0-canvas);
+  color: var(--ink-primary);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Top Header */
+.veo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px var(--frame-pad);
+  background-color: var(--surface-2-card);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  z-index: 20;
+}
+.veo-brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-control);
+}
+.veo-brand-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.veo-brand-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.veo-brand-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.veo-brand-version {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+.veo-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* Icon & Control Buttons */
+.veo-icon-btn {
+  width: var(--control-sm);
+  height: var(--control-sm);
+  border-radius: var(--radius-control);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform var(--dur-micro) var(--ease-out-expo),
+    background-color var(--dur-micro) ease,
+    border-color var(--dur-micro) ease,
+    color var(--dur-micro) ease;
+}
+.veo-icon-btn:hover:not(:disabled) {
+  background-color: var(--surface-3-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+.veo-icon-btn:active:not(:disabled) {
+  transform: scale(0.94);
+  transition-duration: var(--dur-instant);
+}
+.veo-icon-btn[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-soft-border);
+  color: var(--accent-primary);
+}
+
+/* Non-Blocking Connection Status Banner */
+.veo-conn-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px var(--frame-pad);
+  font-size: 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--surface-1-sunken);
+  flex-shrink: 0;
+  transition: background-color var(--dur-panel) ease;
+}
+.veo-conn-strip[data-state="active"] {
+  background-color: var(--status-done-bg);
+  border-bottom-color: var(--status-done-border);
+}
+.veo-conn-strip[data-state="background"] {
+  background-color: var(--status-cooldown-bg);
+  border-bottom-color: var(--status-cooldown-border);
+}
+.veo-conn-indicator {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+.veo-conn-strip[data-state="active"] .veo-conn-indicator {
+  color: var(--status-done-fg);
+}
+.veo-conn-strip[data-state="background"] .veo-conn-indicator {
+  color: var(--status-cooldown-fg);
+}
+.veo-conn-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: var(--status-idle-fg);
+}
+.veo-conn-strip[data-state="active"] .veo-conn-dot {
+  background-color: var(--status-done-fg);
+  box-shadow: 0 0 8px var(--status-done-fg);
+}
+.veo-conn-strip[data-state="background"] .veo-conn-dot {
+  background-color: var(--status-cooldown-fg);
+}
+.veo-conn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  background-color: var(--accent-primary);
+  color: var(--ink-on-accent);
+  flex-shrink: 0;
+  transition: transform var(--dur-micro) var(--ease-out-expo), background-color var(--dur-micro) ease;
+}
+.veo-conn-cta:hover {
+  background-color: var(--accent-primary-hover);
+}
+.veo-conn-cta:active {
+  transform: scale(0.96);
+}
+
+/* Primary 4-Tab Navigation Bar */
+.veo-navbar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px var(--frame-pad);
+  background-color: var(--surface-0-canvas);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+.veo-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1 1 auto;
+  min-width: 0;
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-subtle);
+  padding: 2px;
+  border-radius: var(--radius-subpanel);
+}
+.veo-tab {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: var(--radius-control);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition:
+    background-color var(--dur-micro) ease,
+    color var(--dur-micro) ease,
+    box-shadow var(--dur-micro) ease;
+}
+.veo-tab:hover:not([aria-selected="true"]) {
+  color: var(--ink-primary);
+}
+.veo-tab[aria-selected="true"] {
+  background-color: var(--surface-3-control);
+  color: var(--ink-primary);
+  font-weight: 600;
+  box-shadow: var(--hairline-top), var(--shadow-control);
+}
+.veo-tab-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.veo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 17px;
+  height: 16px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  font-size: 0.625rem;
+  font-weight: 700;
+  background-color: var(--accent-soft-bg);
+  color: var(--accent-primary);
+  border: 1px solid var(--accent-soft-border);
+}
+
+/* Main Workspace & Responsive 2-Column Studio Split */
+.veo-main {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.veo-tabpanel {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: veo-panel-fade var(--dur-panel) var(--ease-out-expo) both;
+}
+@keyframes veo-panel-fade {
+  from { opacity: 0; transform: translate3d(0, 4px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.veo-scroll-area {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: var(--frame-pad);
+}
+
+.veo-studio-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--zone-gap);
+}
+.veo-studio-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--zone-gap);
+  min-width: 0;
+}
+
+@container veo-shell (max-width: 355px) {
+  .veo-tab-icon-optional {
+    display: none;
+  }
+  .veo-stop-label {
+    display: none;
+  }
+}
+
+@container veo-shell (min-width: 720px) {
+  .veo-studio-grid {
+    display: grid;
+    grid-template-columns: minmax(340px, 410px) minmax(0, 1fr);
+    gap: 18px;
+    max-width: 1240px;
+    margin-inline: auto;
+    align-items: start;
+  }
+}
+
+/* 5-Tier Surface Cards & Wells */
+.veo-card {
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-card);
+  padding: var(--card-pad);
+  box-shadow: var(--hairline-top), var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-gap);
+  min-width: 0;
+}
+.veo-well {
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-control);
+  box-shadow: var(--well-inner-shadow);
+}
+
+.veo-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+.veo-card-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink-primary);
+  min-width: 0;
+}
+.veo-section-kicker {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+/* Mode Selector Grid */
+.veo-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.veo-mode-btn {
+  position: relative;
+  min-height: 44px;
+  padding: 7px 6px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.2;
+  transition:
+    transform var(--dur-micro) var(--ease-out-expo),
+    background-color var(--dur-micro) ease,
+    border-color var(--dur-micro) ease,
+    color var(--dur-micro) ease;
+}
+.veo-mode-btn:hover:not(:disabled) {
+  background-color: var(--surface-3-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+.veo-mode-btn:active:not(:disabled) {
+  transform: scale(var(--press-scale));
+}
+.veo-mode-btn[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-primary);
+  color: var(--ink-primary);
+  font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+.veo-mode-btn[data-active="true"] .veo-icon {
+  color: var(--accent-primary);
+}
+
+/* Form Controls */
+.veo-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.veo-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.veo-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+.veo-input,
+.veo-select {
+  width: 100%;
+  height: var(--control-h);
+  padding: 0 10px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-default);
+  color: var(--ink-primary);
+  font-size: 0.8125rem;
+  transition: border-color var(--dur-micro) ease, background-color var(--dur-micro) ease;
+}
+.veo-input::placeholder,
+.veo-textarea::placeholder {
+  color: var(--ink-muted);
+  opacity: 0.75;
+}
+.veo-input:hover:not(:disabled),
+.veo-select:hover:not(:disabled),
+.veo-textarea:hover:not(:disabled) {
+  border-color: var(--border-strong);
+}
+.veo-input:focus,
+.veo-select:focus,
+.veo-textarea:focus {
+  border-color: var(--border-focus);
+  outline: none;
+}
+.veo-select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.veo-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-inline-end: 28px;
+  cursor: pointer;
+}
+.veo-select-chevron {
+  position: absolute;
+  inset-inline-end: 9px;
+  pointer-events: none;
+  color: var(--ink-muted);
+}
+
+.veo-textarea {
+  width: 100%;
+  min-height: 136px;
+  max-height: 320px;
+  resize: vertical;
+  padding: 10px 11px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-default);
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.55;
+  box-shadow: var(--well-inner-shadow);
+  transition: border-color var(--dur-micro) ease;
+}
+
+/* Segmented Pills */
+.veo-segmented {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  border-radius: var(--radius-subpanel);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-subtle);
+}
+.veo-seg-item {
+  flex: 1 1 0;
+  min-width: 0;
+  height: calc(var(--control-h) - 6px);
+  padding: 0 8px;
+  border-radius: var(--radius-chip);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  transition: background-color var(--dur-micro) ease, color var(--dur-micro) ease;
+}
+.veo-seg-item:hover:not([data-active="true"]) {
+  color: var(--ink-primary);
+}
+.veo-seg-item[data-active="true"] {
+  background-color: var(--surface-3-control);
+  color: var(--ink-primary);
+  font-weight: 600;
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-control);
+}
+
+/* Selectable Option Cards (Download Quality & Frame Mode) */
+.veo-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.veo-choice-card {
+  padding: 8px 10px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-default);
+  text-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition:
+    transform var(--dur-micro) var(--ease-out-expo),
+    border-color var(--dur-micro) ease,
+    background-color var(--dur-micro) ease;
+}
+.veo-choice-card:hover {
+  border-color: var(--border-strong);
+}
+.veo-choice-card:active {
+  transform: scale(var(--press-scale));
+}
+.veo-choice-card[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-primary);
+}
+.veo-choice-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+.veo-choice-card[data-active="true"] .veo-choice-top {
+  color: var(--accent-primary);
+}
+.veo-choice-sub {
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+/* Custom Toggle Switch */
+.veo-switch {
+  position: relative;
+  display: inline-flex;
+  width: 34px;
+  height: 20px;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background-color: var(--slider-track);
+  border: 1px solid var(--border-default);
+  transition: background-color 160ms var(--ease-out-expo), border-color 160ms ease;
+}
+.veo-switch[aria-checked="true"] {
+  background-color: var(--accent-primary);
+  border-color: transparent;
+}
+.veo-switch-thumb {
+  position: absolute;
+  top: 2px;
+  inset-inline-start: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
+  transition: transform 160ms var(--ease-out-expo);
+}
+.veo-switch[aria-checked="true"] .veo-switch-thumb {
+  transform: translateX(14px);
+  background-color: var(--ink-on-accent);
+}
+[dir="rtl"] .veo-switch[aria-checked="true"] .veo-switch-thumb {
+  transform: translateX(-14px);
+}
+
+/* Custom Range Slider */
+.veo-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    to right,
+    var(--accent-primary) 0%,
+    var(--accent-primary) var(--progress, 50%),
+    var(--slider-track) var(--progress, 50%),
+    var(--slider-track) 100%
+  );
+  cursor: pointer;
+}
+.veo-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--slider-thumb-bg);
+  border: 2px solid var(--slider-thumb-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  transition: transform 120ms var(--ease-out-expo);
+}
+.veo-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+/* Collapsible Progressive Disclosure Accordions */
+.veo-disclosure {
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-card);
+  box-shadow: var(--hairline-top), var(--shadow-card);
+  overflow: hidden;
+}
+.veo-disclosure-trigger {
+  width: 100%;
+  padding: 10px var(--card-pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: start;
+  transition: background-color var(--dur-micro) ease;
+}
+.veo-disclosure-trigger:hover {
+  background-color: var(--surface-3-control);
+}
+.veo-disclosure-summary {
+  font-size: 0.6875rem;
+  color: var(--ink-muted);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 2px 8px;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.veo-chevron {
+  color: var(--ink-muted);
+  transition: transform var(--dur-panel) var(--ease-out-expo);
+}
+.veo-disclosure[data-open="true"] .veo-chevron {
+  transform: rotate(180deg);
+}
+.veo-accordion-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--dur-panel) var(--ease-out-expo),
+    opacity 160ms ease;
+}
+.veo-disclosure[data-open="true"] .veo-accordion-grid {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.veo-accordion-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+.veo-accordion-body {
+  padding: 2px var(--card-pad) var(--card-pad);
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-gap);
+  border-top: 1px solid var(--border-subtle);
+  padding-top: var(--stack-gap);
+}
+
+/* Dropzone & Reference Image Grid */
+.veo-dropzone {
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--radius-subpanel);
+  background-color: var(--surface-1-sunken);
+  padding: 10px;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms var(--ease-spring);
+}
+.veo-dropzone[data-drag="true"] {
+  border-color: var(--accent-primary);
+  background-color: var(--accent-soft-bg);
+  transform: scale(1.01);
+}
+.veo-thumb-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.veo-thumb {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  border-radius: var(--radius-control);
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  background-color: var(--surface-3-control);
+  cursor: grab;
+  user-select: none;
+  transition: transform 150ms var(--ease-spring), border-color 150ms ease, opacity 150ms ease;
+}
+.veo-thumb[data-drag-over="true"] {
+  border-color: var(--accent-primary);
+  transform: scale(1.06);
+}
+.veo-thumb[data-dragging="true"] {
+  opacity: 0.45;
+}
+.veo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.veo-thumb-idx {
+  position: absolute;
+  top: 3px;
+  inset-inline-start: 3px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  font-size: 0.625rem;
+  font-weight: 700;
+  background: rgba(5, 8, 12, 0.75);
+  color: #f8fafc;
+}
+.veo-thumb-del {
+  position: absolute;
+  top: 3px;
+  inset-inline-end: 3px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: rgba(5, 8, 12, 0.75);
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 120ms ease;
+}
+.veo-thumb-del:hover {
+  background-color: var(--status-error-fg);
+  color: #ffffff;
+}
+
+/* Chips & Semantic Status Pills */
+.veo-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  border: 1px solid var(--status-idle-border);
+  background-color: var(--status-idle-bg);
+  color: var(--status-idle-fg);
+  white-space: nowrap;
+}
+.veo-chip[data-tone="idle"]      { color: var(--status-idle-fg);     background: var(--status-idle-bg);     border-color: var(--status-idle-border); }
+.veo-chip[data-tone="queued"]    { color: var(--status-queued-fg);   background: var(--status-queued-bg);   border-color: var(--status-queued-border); }
+.veo-chip[data-tone="running"],
+.veo-chip[data-tone="generating"]{ color: var(--status-gen-fg);      background: var(--status-gen-bg);      border-color: var(--status-gen-border); }
+.veo-chip[data-tone="upscaling"] { color: var(--status-upscale-fg);  background: var(--status-upscale-bg);  border-color: var(--status-upscale-border); }
+.veo-chip[data-tone="cooldown"],
+.veo-chip[data-tone="paused"],
+.veo-chip[data-tone="partial"]   { color: var(--status-cooldown-fg); background: var(--status-cooldown-bg); border-color: var(--status-cooldown-border); }
+.veo-chip[data-tone="completed"] { color: var(--status-done-fg);     background: var(--status-done-bg);     border-color: var(--status-done-border); }
+.veo-chip[data-tone="error"]     { color: var(--status-error-fg);    background: var(--status-error-bg);    border-color: var(--status-error-border); }
+
+/* Queue Rows & GPU-Composited Progress Bar */
+.veo-queue-row {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 62px;
+}
+.veo-queue-row:last-child {
+  border-bottom: none;
+}
+.veo-queue-row[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+}
+.veo-queue-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.veo-queue-prompt {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.veo-progress-track {
+  position: relative;
+  height: 5px;
+  border-radius: var(--radius-pill);
+  background-color: var(--progress-track-bg);
+  overflow: hidden;
+  contain: strict;
+}
+.veo-progress-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-color: var(--bar-color, var(--accent-primary));
+  transform-origin: left center;
+  transform: scaleX(var(--progress-ratio, 0));
+  transition: transform var(--dur-progress) var(--ease-out-expo);
+  will-change: transform;
+}
+[dir="rtl"] .veo-progress-fill {
+  transform-origin: right center;
+}
+.veo-progress-shimmer {
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--accent-soft-border) 25%,
+    rgba(255, 255, 255, 0.78) 50%,
+    var(--accent-soft-border) 75%,
+    transparent 100%
+  );
+  transform: translate3d(-110%, 0, 0);
+  animation: veo-shimmer 1.45s var(--ease-in-out-quart) infinite;
+  will-change: transform;
+}
+@keyframes veo-shimmer {
+  0%   { transform: translate3d(-110%, 0, 0); }
+  100% { transform: translate3d(240%, 0, 0); }
+}
+
+/* Secondary Ghost / Pill Action Buttons */
+.veo-btn-secondary {
+  height: var(--control-sm);
+  padding: 0 9px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-default);
+  color: var(--ink-secondary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition:
+    transform var(--dur-micro) var(--ease-out-expo),
+    background-color var(--dur-micro) ease,
+    border-color var(--dur-micro) ease,
+    color var(--dur-micro) ease;
+}
+.veo-btn-secondary:hover:not(:disabled) {
+  background-color: var(--surface-3-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+.veo-btn-secondary:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Sticky Transport Footer Bar (Zero 5-Button Clipping!) */
+.veo-transport {
+  padding: 10px var(--frame-pad);
+  background-color: var(--surface-2-card);
+  border-top: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  z-index: 20;
+}
+.veo-btn-primary {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: var(--radius-control);
+  background-color: var(--accent-primary);
+  color: var(--ink-on-accent);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--hairline-top), 0 4px 14px -3px var(--accent-glow);
+  transition:
+    transform var(--dur-micro) var(--ease-out-expo),
+    background-color var(--dur-micro) ease,
+    box-shadow var(--dur-micro) ease;
+}
+.veo-btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-primary-hover);
+  transform: translate3d(0, -1px, 0);
+}
+.veo-btn-primary:active:not(:disabled) {
+  transform: scale(var(--press-scale));
+  background-color: var(--accent-primary-press);
+}
+.veo-kbd {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.18);
+  color: inherit;
+  opacity: 0.85;
+}
+:root[data-theme="light"] .veo-kbd {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.veo-btn-pause {
+  flex: 1 1 auto;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-control);
+  background-color: var(--status-cooldown-bg);
+  border: 1px solid var(--status-cooldown-border);
+  color: var(--status-cooldown-fg);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform var(--dur-micro) var(--ease-out-expo), filter var(--dur-micro) ease;
+}
+.veo-btn-pause:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+.veo-btn-pause:active:not(:disabled) {
+  transform: scale(var(--press-scale));
+}
+
+.veo-btn-stop {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-control);
+  background-color: var(--status-error-bg);
+  border: 1px solid var(--status-error-border);
+  color: var(--status-error-fg);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  transition: transform var(--dur-micro) var(--ease-out-expo), filter var(--dur-micro) ease;
+}
+.veo-btn-stop:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+.veo-btn-stop:active:not(:disabled) {
+  transform: scale(var(--press-scale));
+}
+
+/* Logs Console */
+.veo-log-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px var(--frame-pad);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  background-color: var(--surface-1-sunken);
+}
+.veo-log-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 3px 0;
+  line-height: 1.45;
+  border-bottom: 1px solid var(--border-subtle);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 24px;
+}
+.veo-log-time {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  min-width: 7ch;
+}
+.veo-log-msg {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  color: var(--ink-primary);
+}
+.veo-log-row[data-level="warn"] .veo-log-msg  { color: var(--status-cooldown-fg); }
+.veo-log-row[data-level="error"] .veo-log-msg { color: var(--status-error-fg); }
+
+/* Empty States */
+.veo-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 36px 20px;
+  gap: 10px;
+  color: var(--ink-muted);
+}
+.veo-empty-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--border-default);
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.veo-empty-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+.veo-empty-sub {
+  font-size: 0.75rem;
+  max-width: 28ch;
+  line-height: 1.45;
+}
+
+/* Popover Menu */
+.veo-popover-wrap {
+  position: relative;
+}
+.veo-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  inset-inline-end: 0;
+  min-width: 210px;
+  padding: 6px;
+  border-radius: var(--radius-subpanel);
+  background-color: var(--surface-4-glass);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--hairline-glass), var(--shadow-floating);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: veo-pop-in 150ms var(--ease-out-expo) both;
+}
+@keyframes veo-pop-in {
+  from { opacity: 0; transform: translate3d(0, -4px, 0) scale(0.97); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+.veo-menu-item {
+  width: 100%;
+  padding: 7px 9px;
+  border-radius: var(--radius-chip);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  text-align: start;
+  transition: background-color 120ms ease;
+}
+.veo-menu-item:hover:not(:disabled) {
+  background-color: var(--surface-3-hover);
+}
+.veo-menu-divider {
+  height: 1px;
+  background-color: var(--border-subtle);
+  margin: 4px 2px;
+}
+
+/* Floating Glass Modals */
+.veo-modal-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  background-color: var(--surface-backdrop);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: veo-fade-in 180ms ease both;
+}
+@keyframes veo-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.veo-modal {
+  width: 100%;
+  max-width: 360px;
+  max-height: calc(100dvh - 32px);
+  border-radius: var(--radius-card);
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--hairline-glass), var(--shadow-floating);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: veo-modal-enter 220ms var(--ease-out-expo) both;
+}
+@keyframes veo-modal-enter {
+  from { opacity: 0; transform: translate3d(0, 8px, 0) scale(0.96); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+.veo-modal-header {
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.veo-modal-body {
+  padding: 14px 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.veo-modal-footer {
+  padding: 11px 15px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.veo-step-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: var(--radius-subpanel);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-subtle);
+}
+.veo-step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background-color: var(--accent-soft-bg);
+  border: 1px solid var(--accent-soft-border);
+  color: var(--accent-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Bespoke Non-Blocking Toast Viewport */
+.veo-toast-stack {
+  position: absolute;
+  inset-inline: 12px;
+  bottom: 64px;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+}
+.veo-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 11px;
+  border-radius: var(--radius-subpanel);
+  background-color: var(--surface-4-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-floating);
+  font-size: 0.75rem;
+  font-weight: 500;
+  animation: veo-toast-up 180ms var(--ease-out-expo) both;
+}
+.veo-toast[data-tone="success"] { border-color: var(--status-done-border); }
+.veo-toast[data-tone="warn"]    { border-color: var(--status-cooldown-border); }
+.veo-toast[data-tone="error"]   { border-color: var(--status-error-border); }
+@keyframes veo-toast-up {
+  from { opacity: 0; transform: translate3d(0, 8px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Reduced Motion Accessibility Compliance */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 0ms;
+    --dur-micro: 0ms;
+    --dur-panel: 0ms;
+    --dur-progress: 0ms;
+    --press-scale: 1;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .veo-progress-shimmer {
+    width: 100%;
+    transform: none !important;
+    animation: none !important;
+    background: var(--accent-soft-bg);
+  }
+}
+
+/* Generation 2 UX & Trust Protections */
+.veo-preflight-bar {
+  padding: 5px var(--frame-pad);
+  background-color: var(--surface-1-sunken);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.69rem;
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+}
+.veo-preflight-bar[data-blocked="true"] {
+  background-color: var(--status-cooldown-bg);
+  border-top-color: var(--status-cooldown-border);
+  color: var(--status-cooldown-fg);
+}
+.veo-btn-connect-outline {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--accent-soft-border);
+  color: var(--accent-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  transition: background-color var(--dur-micro) ease, transform var(--dur-micro) var(--ease-out-expo);
+}
+.veo-btn-connect-outline:hover {
+  background-color: var(--accent-soft-bg);
+}
+.veo-btn-connect-outline:active {
+  transform: scale(var(--press-scale));
+}
+.veo-conflict-bar {
+  padding: 8px 10px;
+  border-radius: var(--radius-control);
+  background-color: var(--status-cooldown-bg);
+  border: 1px solid var(--status-cooldown-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+}
+.veo-toast-action {
+  padding: 2px 8px;
+  border-radius: 5px;
+  background-color: var(--accent-soft-bg);
+  border: 1px solid var(--accent-soft-border);
+  color: var(--accent-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+/* Generation 3 Power Workflow & Accessibility Styles */
+.veo-preset-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.veo-tool-strip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.veo-tool-pill {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  font-size: 0.68rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: background-color var(--dur-micro) ease, border-color var(--dur-micro) ease, color var(--dur-micro) ease;
+}
+.veo-tool-pill:hover {
+  background-color: var(--surface-3-hover);
+  color: var(--ink-primary);
+}
+.veo-tool-pill[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-soft-border);
+  color: var(--accent-primary);
+}
+.veo-thumb-nav {
+  position: absolute;
+  bottom: 2px;
+  inset-inline: 2px;
+  display: flex;
+  justify-content: space-between;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.veo-thumb:hover .veo-thumb-nav,
+.veo-thumb:focus-within .veo-thumb-nav {
+  opacity: 1;
+}
+.veo-thumb-move-btn {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: rgba(5, 8, 12, 0.82);
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.veo-thumb-move-btn:hover:not(:disabled) {
+  background: var(--accent-primary);
+  color: var(--ink-on-accent);
+}
+.veo-override-pill {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  background-color: var(--accent-soft-bg);
+  border: 1px solid var(--accent-soft-border);
+  border-radius: var(--radius-pill);
+  padding: 1px 7px;
+}
+.veo-global-run-strip {
+  padding: 6px var(--frame-pad);
+  background-color: var(--status-gen-bg);
+  border-bottom: 1px solid var(--status-gen-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--status-gen-fg);
+  flex-shrink: 0;
+}
+.veo-global-run-strip[data-alert="true"] {
+  background-color: var(--status-error-bg);
+  border-bottom-color: var(--status-error-border);
+  color: var(--status-error-fg);
+}
+
+/* Generation 4 Signature Polish, Accessibility & Coarse-Pointer Guards */
+.veo-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.veo-preset-pill {
+  height: 24px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-default);
+  color: var(--ink-secondary);
+  font-size: 0.71rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-micro) ease,
+    border-color var(--dur-micro) ease,
+    color var(--dur-micro) ease,
+    transform var(--dur-micro) var(--ease-out-expo);
+}
+.veo-preset-pill:hover:not(:disabled) {
+  background-color: var(--surface-3-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+.veo-preset-pill:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.veo-preset-pill[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.veo-override-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+  box-shadow: 0 0 6px var(--accent-primary);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.veo-preview-row {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  min-width: 0;
+  transition: background-color var(--dur-micro) ease, opacity var(--dur-micro) ease;
+}
+.veo-preview-row:last-child {
+  border-bottom: none;
+}
+.veo-preview-row:hover {
+  background-color: var(--surface-2-card);
+}
+.veo-preview-row[data-skipped="true"] {
+  opacity: 0.52;
+}
+
+.veo-preview-toolbar {
+  padding: 6px 10px;
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--surface-2-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.veo-cross-run-strip {
+  padding: 6px var(--frame-pad);
+  background-color: var(--status-gen-bg);
+  border-bottom: 1px solid var(--status-gen-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--status-gen-fg);
+  flex-shrink: 0;
+}
+
+.veo-token-bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+.veo-token-chip {
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 5px;
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-code);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  transition: border-color var(--dur-micro) ease, background-color var(--dur-micro) ease;
+}
+.veo-token-chip:hover {
+  background-color: var(--surface-3-hover);
+  border-color: var(--accent-soft-border);
+}
+
+.veo-resolved-path {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--ink-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.veo-error-rescue {
+  margin: auto;
+  width: calc(100% - 24px);
+  max-width: 360px;
+  padding: 18px 16px;
+  border-radius: var(--radius-card);
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--status-error-border);
+  box-shadow: var(--shadow-floating);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: start;
+}
+
+/* Coarse-Pointer / Touch 320px Ergonomics */
+@media (hover: none), (pointer: coarse) {
+  .veo-thumb {
+    width: 68px;
+    height: 68px;
+  }
+  .veo-thumb-nav {
+    opacity: 1;
+    gap: 4px;
+  }
+  .veo-thumb-move-btn {
+    width: 26px;
+    height: 24px;
+  }
+  .veo-thumb-del {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .veo-override-dot,
+  .veo-conn-dot {
+    box-shadow: none !important;
+  }
+}
+
+/* ==========================================================================
+   GENERATION 3.5 & GENERATION 4 SIGNATURE POLISH, TOUCH & ACCESSIBILITY
+   ========================================================================== */
+
+/* Visually Hidden Screen-Reader Live Announcer */
+.veo-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Preset Pills, Override Indicator Dot & Dynamic Folder Token Chips */
+.veo-preset-pill,
+.veo-token-chip {
+  height: 24px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-default);
+  color: var(--ink-secondary);
+  font-size: 0.69rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+  transition:
+    transform var(--dur-micro) var(--ease-out-expo),
+    background-color var(--dur-micro) ease,
+    border-color var(--dur-micro) ease,
+    color var(--dur-micro) ease;
+}
+.veo-preset-pill:hover:not(:disabled),
+.veo-token-chip:hover:not(:disabled) {
+  background-color: var(--surface-3-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+.veo-preset-pill:active:not(:disabled),
+.veo-token-chip:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.veo-preset-pill[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+.veo-token-chip {
+  height: 20px;
+  padding: 0 6px;
+  font-family: var(--font-mono);
+  font-size: 0.63rem;
+}
+
+.veo-override-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+  box-shadow: 0 0 0 2px var(--accent-soft-bg);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Interactive Payload Preview Rows & Bulk Storyboard Bar */
+.veo-preview-bulk-bar {
+  padding: 6px 10px;
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--surface-2-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.veo-preview-row {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.73rem;
+  color: var(--ink-primary);
+  transition: background-color 120ms ease, opacity 120ms ease;
+}
+.veo-preview-row:last-child {
+  border-bottom: none;
+}
+.veo-preview-row:hover {
+  background-color: var(--surface-2-card);
+}
+.veo-preview-row[data-skipped="true"] {
+  opacity: 0.52;
+}
+
+/* Cross-Tab Active Run Strip & Flow Hub Sub-State Banner */
+.veo-cross-run-strip {
+  padding: 6px var(--frame-pad);
+  background-color: var(--status-gen-bg);
+  border-bottom: 1px solid var(--status-gen-border);
+  color: var(--status-gen-fg);
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.veo-conn-strip[data-state="hub"] {
+  background-color: var(--status-cooldown-bg);
+  border-bottom-color: var(--status-cooldown-border);
+  color: var(--status-cooldown-fg);
+}
+.veo-conn-strip[data-state="hub"] .veo-conn-dot {
+  background-color: var(--status-cooldown-fg);
+  box-shadow: 0 0 0 3px var(--status-cooldown-bg);
+}
+
+/* Stale Draft Notice Pill */
+.veo-stale-draft-bar {
+  padding: 6px 9px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.69rem;
+  color: var(--ink-secondary);
+}
+
+/* Self-Healing Root ErrorBoundary Fallback Card */
+.veo-error-boundary {
+  min-height: 100dvh;
+  padding: 24px 16px;
+  background-color: var(--surface-0-canvas, #090c10);
+  color: var(--ink-primary, #f1f5f9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.veo-error-card {
+  width: 100%;
+  max-width: 360px;
+  padding: 18px;
+  border-radius: 12px;
+  background-color: var(--surface-2-card, #11161d);
+  border: 1px solid var(--status-error-border, rgba(248, 113, 113, 0.35));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Coarse-Pointer / Touchscreen Accessibility Compliance */
+@media (hover: none), (pointer: coarse) {
+  .veo-thumb-nav {
+    opacity: 1;
+  }
+  .veo-thumb-move-btn {
+    width: 21px;
+    height: 21px;
+  }
+  .veo-thumb-del {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* v2.4.1 Guided 1-2-3 Setup & No-Download Clarity */
+.veo-ux-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: var(--radius-subpanel);
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--border-subtle);
+}
+.veo-step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.veo-step-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.veo-step-num-badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--accent-soft-bg);
+  border: 1.5px solid var(--accent-primary);
+  color: var(--accent-primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.veo-step-num-badge[data-done="true"] {
+  background-color: var(--status-done-bg);
+  border-color: var(--status-done-fg);
+  color: var(--status-done-fg);
+}
+.veo-step-num-badge[data-warn="true"] {
+  background-color: var(--status-cooldown-bg);
+  border-color: var(--status-cooldown-fg);
+  color: var(--status-cooldown-fg);
+}
+.veo-step-card-guided {
+  background-color: var(--surface-2-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-card);
+  padding: var(--card-pad);
+  box-shadow: var(--hairline-top), var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.veo-step-card-guided[data-warn="true"] {
+  border-color: var(--status-cooldown-border);
+  background-color: var(--status-cooldown-bg);
+}
+.veo-step-card-guided[data-done="true"] {
+  padding: 8px var(--card-pad);
+  border-color: var(--status-done-border);
+}
+.veo-cat-kicker {
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-top: 2px;
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.veo-nodl-banner {
+  padding: 8px 10px;
+  border-radius: var(--radius-control);
+  background-color: var(--accent-soft-bg);
+  border: 1px solid var(--accent-soft-border);
+  color: var(--ink-primary);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* v2.4.2 Studio Palette Swatches & Background Multi-Tasking Box */
+.veo-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+.veo-swatch-btn {
+  height: 27px;
+  padding: 0 8px;
+  border-radius: var(--radius-chip);
+  background-color: var(--surface-3-control);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.69rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: border-color var(--dur-micro) ease, background-color var(--dur-micro) ease, color var(--dur-micro) ease;
+}
+.veo-swatch-btn:hover {
+  background-color: var(--surface-3-hover);
+  color: var(--ink-primary);
+}
+.veo-swatch-btn[data-active="true"] {
+  background-color: var(--accent-soft-bg);
+  border-color: var(--accent-primary);
+  color: var(--ink-primary);
+}
+.veo-swatch-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+}
+.veo-bg-runner-box {
+  margin-top: 2px;
+  padding: 8px 10px;
+  border-radius: var(--radius-control);
+  background-color: var(--surface-1-sunken);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
